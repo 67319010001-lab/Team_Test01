@@ -2,90 +2,27 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <title>สมัครสมาชิก</title>
-    <style>
-        body{
-            font-family: Tahoma, sans-serif;
-            background:#cdd3ff;
-        }
+    <title>Login</title>
 
-        .box{
-            width: 450px;
-            margin: 50px auto;
-            border:1px solid #290848;
-            border-radius:10px;
-            padding:30px;
-        }
-
-        h2{
-            text-align:center;
-            margin-bottom:30px;
-        }
-
-        table{
-            width:100%;
-        }
-
-        td{
-            padding:8px;
-        }
-
-        input[type=text],
-        input[type=password]{
-            width:100%;
-            padding:8px;
-            border:1px solid #7443be;
-            border-radius:5px;
-        }
-
-        .btn{
-            width:150px;
-            padding:10px;
-            background:rgb(88, 85, 255);
-            border:2px solid #000;
-            border-radius:6px;
-            font-size:16px;
-            cursor:pointer;
-        }
-
-        .btn-group{
-            text-align:center;
-            margin-top:20px;
-        }
-
-        .btn:hover{
-            background:#8295ff;
-        }
-    </style>
+    <!-- เรียกใช้ไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="box">
-    <h2>สมัครสมาชิก</h2>
+<div class="login-box">
+    <h2>สมาชิก Login เข้าสู่ระบบ</h2>
 
-    <form action="insert_member.php" method="post">
-        <table>
-            <tr>
-                <td>username :</td>
-                <td><input type="text" name="username" required></td>
-            </tr>
-            <tr>
-                <td>password :</td>
-                <td><input type="password" name="password" required></td>
-            </tr>
-            <tr>
-                <td>mem_name :</td>
-                <td><input type="text" name="mem_name"></td>
-            </tr>
-            <tr>
-                <td>mem_surname :</td>
-                <td><input type="text" name="mem_surname"></td>
-            </tr>
-            <tr>
-                <td>mem_phone :</td>
-                <td><input type="text" name="mem_phone"></td>
-            </tr>
-        </table>
+    <form method="POST" action="">
+        <div class="row">
+            <label>Username:</label>
+            <input type="text" name="username">
+        </div>
+
+        <div class="row">
+            <label>Password:</label>
+            <input type="password" name="password">
+        </div>
 
         <div class="btn-group">
             <button type="submit" class="btn">บันทึก</button>
